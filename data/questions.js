@@ -1,207 +1,217 @@
 const questions = 
 
-
 [
     {
         id: "001",
-        media: "text",
-        question: "Gerakan melempar dan menangkap bola termasuk gerak",
-        answers: ["Manipulatif", "Istirahat", "Diam"],
+        media: "image",
+        image: "soal/pic/001.jpg",
+        question: "Olahraga apakah yang sedang dimainkan?",
+        answers: ["Sepak bola", "Bulu tangkis", "Catur"],
         correct: 0,
         score: 500
     },
     {
         id: "002",
         media: "text",
-        question: "Saat melempar bola, kita menggunakan",
-        answers: ["Kaki", "Tangan", "Kepala"],
+        question: "Alat yang digunakan untuk bermain sepak bola adalah ...",
+        answers: ["Raket", "Bola", "Papan catur"],
         correct: 1,
         score: 500
     },
     {
         id: "003",
-        media: "text",
-        question: "Saat menangkap bola, pandangan mata sebaiknya ke",
-        answers: ["Belakang", "Atas terus", "Arah datangnya bola"],
+        media: "image",
+        image: "soal/pic/003.jpg",
+        question: "Alat tersebut digunakan untuk bermain ...",
+        answers: ["Sepak bola", "Catur", "Bulu tangkis"],
         correct: 2,
         score: 500
     },
     {
         id: "004",
         media: "text",
-        question: "Gerakan menendang bola menggunakan",
-        answers: ["Kaki", "Tangan", "Siku"],
+        question: "Dalam permainan sepak bola, bola ditendang menggunakan ...",
+        answers: ["Kaki", "Tangan", "Kepala saja"],
         correct: 0,
         score: 500
     },
     {
         id: "005",
-        media: "text",
-        question: "Menggiring bola dalam permainan sepak bola dilakukan dengan cara",
-        answers: ["Memukul bola", "Menendang bola perlahan sambil bergerak", "Melempar bola"],
+        media: "image",
+        image: "soal/pic/005.jpg",
+        question: "Apa fungsi gawang?",
+        answers: [
+            "Tempat duduk pemain",
+            "Tempat memasukkan bola untuk mencetak gol",
+            "Tempat menyimpan sepatu"
+        ],
         correct: 1,
         score: 500
     },
     {
         id: "006",
         media: "text",
-        question: "Sepak bola termasuk permainan",
-        answers: ["Bola kecil", "Tanpa bola", "Bola besar"],
-        correct: 2,
+        question: "Permainan bulu tangkis menggunakan alat pemukul yang disebut ...",
+        answers: ["Raket", "Tongkat", "Pemukul kayu"],
+        correct: 0,
         score: 500
     },
     {
         id: "007",
-        media: "text",
-        question: "Permainan basket termasuk permainan",
-        answers: ["Bola kecil", "Bola besar", "Air"],
-        correct: 1,
+        media: "image",
+        image: "soal/pic/007.jpg",
+        question: "Permainan apakah yang menggunakan papan tersebut?",
+        answers: ["Sepak bola", "Bulu tangkis", "Catur"],
+        correct: 2,
         score: 500
     },
     {
         id: "008",
         media: "text",
-        question: "Gerakan berjalan dan berlari termasuk gerak",
-        answers: ["Manipulatif", "Nonlokomotor", "Lokomotor"],
-        correct: 2,
+        question: "Dalam permainan sepak bola, pemain yang menjaga gawang disebut ...",
+        answers: ["Wasit", "Penjaga gawang", "Penonton"],
+        correct: 1,
         score: 500
     },
     {
         id: "009",
-        media: "text",
-        question: "Gerakan memutar badan termasuk gerak",
-        answers: ["Lokomotor", "Nonlokomotor", "Manipulatif"],
-        correct: 1,
+        media: "image",
+        image: "soal/pic/009.jpg",
+        question: "Permainan tersebut adalah ...",
+        answers: ["Bulu tangkis", "Sepak bola", "Catur"],
+        correct: 0,
         score: 500
     },
     {
         id: "010",
         media: "text",
-        question: "Gerak yang dilakukan dengan memainkan benda disebut gerak",
-        answers: ["Manipulatif", "Lokomotor", "Nonlokomotor"],
-        correct: 0,
+        question: "Dalam permainan bulu tangkis, benda kecil yang dipukul menggunakan raket disebut ...",
+        answers: ["Bola basket", "Kok", "Kelereng"],
+        correct: 1,
         score: 500
     },
     {
         id: "011",
         media: "text",
-        question: "Sebelum melakukan olahraga, sebaiknya kita melakukan",
-        answers: ["Tidur", "Makan banyak", "Pemanasan"],
+        question: "Permainan catur dimainkan di atas ...",
+        answers: ["Lapangan rumput", "Kolam renang", "Papan catur"],
         correct: 2,
         score: 500
     },
     {
         id: "012",
         media: "text",
-        question: "Setelah selesai berolahraga, sebaiknya kita melakukan",
-        answers: ["Berlari cepat", "Pendinginan", "Melompat terus"],
-        correct: 1,
+        question: "Apa yang harus dilakukan untuk memainkan sepak bola?",
+        answers: ["Ditendang", "Disisir", "Ditiup"],
+        correct: 0,
         score: 500
     },
     {
         id: "013",
         media: "text",
-        question: "Salah satu manfaat olahraga bagi tubuh adalah",
-        answers: ["Membuat tubuh sehat dan kuat", "Membuat tubuh mudah sakit", "Membuat tubuh lemas"],
-        correct: 0,
+        question: "Dalam permainan catur, kita menggunakan ...",
+        answers: ["Raket dan kok", "Buah catur", "Sepatu bola"],
+        correct: 1,
         score: 500
     },
     {
         id: "014",
         media: "text",
-        question: "Berdiri dengan satu kaki merupakan latihan",
-        answers: ["Kecepatan", "Keseimbangan", "Melempar"],
+        question: "sebelum berolah raga kita harus",
+        answers: ["Tidur", "Pemanasan", "Mandi"],
         correct: 1,
         score: 500
     },
     {
         id: "015",
         media: "text",
-        question: "Ketika berdiri dengan satu kaki, kita harus menjaga tubuh agar",
-        answers: ["Tidak mudah jatuh", "Terus bergerak", "Membungkuk"],
-        correct: 0,
+        question: "Saat bermain sepak bola, kita harus ...",
+        answers: ["Saling mendorong", "Bertengkar", "Bermain dengan tertib"],
+        correct: 2,
         score: 500
     },
     {
         id: "016",
-        media: "text",
-        question: "Gerakan berguling ke belakang termasuk gerakan",
-        answers: ["Berjalan", "Melempar", "Senam lantai"],
-        correct: 2,
+        media: "image",
+        image: "soal/pic/016.jpg",
+        question: "Buah catur apakah itu?",
+        answers: ["Kuda", "Raja", "Benteng"],
+        correct: 0,
         score: 500
     },
     {
         id: "017",
         media: "text",
-        question: "Sikap awal melakukan gerakan lompat katak adalah",
-        answers: ["Berdiri tegak dengan tangan di pinggang", "Jongkok dengan kedua kaki ditekuk", "Tidur telentang"],
+        question: "Dalam permainan bulu tangkis, kok harus dipukul melewati ...",
+        answers: ["Gawang", "Net", "Papan catur"],
         correct: 1,
         score: 500
     },
     {
         id: "018",
-        media: "text",
-        question: "Gerakan melompat dilakukan dengan tumpuan",
-        answers: ["Kedua kaki", "Satu tangan", "Kepala"],
-        correct: 0,
+        media: "image",
+        image: "soal/pic/018.jpg",
+        question: "Bermain bola bersama teman harus ...",
+        answers: ["Saling berebut", "Saling mengejek", "Bekerja sama"],
+        correct: 2,
         score: 500
     },
     {
         id: "019",
         media: "text",
-        question: "Gerakan mengayunkan tangan dapat melatih",
-        answers: ["Pendengaran", "Penglihatan", "Kelenturan dan kekuatan otot tangan"],
-        correct: 2,
+        question: "Buah catur yang paling penting untuk dijaga adalah ...",
+        answers: ["Raja", "Pion", "Kuda"],
+        correct: 0,
         score: 500
     },
     {
         id: "020",
-        media: "text",
-        question: "Gerakan meliukkan badan berguna untuk melatih",
-        answers: ["Kelenturan tubuh", "Kekuatan gigi", "Pendengaran"],
-        correct: 0,
+        media: "image",
+        image: "soal/pic/020.jpg",
+        question: "Apa nama alat yang dipegang anak itu?",
+        answers: ["Bola", "Raket", "Peluit"],
+        correct: 1,
         score: 500
     },
     {
         id: "021",
         media: "text",
-        question: "Ketika berjalan, pandangan mata sebaiknya ke",
-        answers: ["Belakang", "Depan", "Bawah terus"],
-        correct: 1,
+        question: "Saat bermain sepak bola, kita mencetak gol dengan memasukkan bola ke ...",
+        answers: ["Keranjang", "Kotak mainan", "Gawang"],
+        correct: 2,
         score: 500
     },
     {
         id: "022",
         media: "text",
-        question: "Gerakan senam sebaiknya dilakukan dengan",
-        answers: ["Terburu-buru", "Sembarangan", "Hati-hati dan mengikuti gerakan"],
-        correct: 2,
+        question: "Permainan catur melatih kita untuk ...",
+        answers: ["Berpikir", "Berlari cepat", "Melompat tinggi"],
+        correct: 0,
         score: 500
     },
     {
         id: "023",
-        media: "text",
-        question: "Gerakan melompat dan meloncat dapat melatih kekuatan otot",
-        answers: ["Kaki", "Tangan", "Leher"],
-        correct: 0,
+        media: "image",
+        image: "soal/pic/023.jpg",
+        question: "Dalam sepak bola posisi apa yang boleh memegang bola?",
+        answers: ["Penyerang", "Kiper", "Gelandang"],
+        correct: 1,
         score: 500
     },
     {
         id: "024",
         media: "text",
-        question: "Olahraga sebaiknya dilakukan secara",
-        answers: ["Jarang sekali", "Teratur", "Hanya saat sakit"],
-        correct: 1,
+        question: "Saat bermain olahraga bersama teman, jika teman kita menang, sebaiknya kita ...",
+        answers: ["Marah", "Mengganggu", "Memberi selamat"],
+        correct: 2,
         score: 500
     },
     {
         id: "025",
         media: "text",
-        question: "Ketika melakukan gerakan jalan sambil jongkok, posisi badan adalah",
-        answers: ["Berdiri tegak", "Tidur telentang", "Jongkok"],
-        correct: 2,
+        question: "Apa yang harus kita lakukan agar tubuh sehat dan kuat?",
+        answers: ["Rajin berolahraga", "Malas bergerak", "Tidur sepanjang hari"],
+        correct: 0,
         score: 500
     }
 ]
-
-
